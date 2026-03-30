@@ -1,0 +1,22 @@
+# Основні бібліотеки
+torch>=2.0.0
+torch-geometric>=2.3.0
+
+# Для обробки даних
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# Візуалізація
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0
+
+# Інші утиліти
+tqdm>=4.65.0
+jupyter>=1.0.0
+ipykernel>=6.25.0
+networkx>=3.1
+
+# Для роботи з дисбалансом класів
+imbalanced-learn>=0.11.0
